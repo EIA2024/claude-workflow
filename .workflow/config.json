@@ -1,0 +1,19 @@
+{
+  "schema_version": 3,
+  "base_branch": "main",
+  "workflow_branch_prefix": "workflow/",
+  "integration_branch_prefix": "integration/",
+  "runtime_dir": ".workflow/runtime",
+  "run_id_format": "WF-YYYYMMDD-NNN-slug",
+  "candidate_freeze_required": true,
+  "single_writer_per_worktree": true,
+  "allow_cross_agent_takeover": true,
+  "auto_memory_policy": "disabled",
+  "raw_logs_tracked": false,
+  "worktree": {
+    "placement": "project-specific-sibling",
+    "root_template": "../.{repo_name}-worktrees",
+    "cleanup_empty_root": true,
+    "allow_inside_repository": false
+  }
+}

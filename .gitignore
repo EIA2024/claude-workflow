@@ -1,0 +1,15 @@
+
+# Prompt-driven workflow runtime state
+.workflow/runtime/
+.workflow/**/*.tmp
+.workflow/**/*.log
+
+# Worktrees are external by default.
+# These entries protect the repository if placement is explicitly overridden.
+.workflow-worktrees/
+.worktrees/
+.workflow/worktrees/
+
+# Common local artifacts
+.DS_Store
+Thumbs.db
